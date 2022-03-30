@@ -1,4 +1,4 @@
-#Retrieving AWS credentials securely via SAML
+# Retrieving AWS credentials securely via SAML
 https://github.com/moritzheiber/crowbar
 
 - you need AWS CLI
